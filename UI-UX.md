@@ -1,0 +1,1 @@
+https://www.figma.com/file/olRtA0yhGMJfrcvOwRzsEA/Shreeji-Chikki?type=design&node-id=0-1&mode=design&t=lHFA4TyFXRX8IKIV-0
